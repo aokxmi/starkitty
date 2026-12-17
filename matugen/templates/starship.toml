@@ -161,3 +161,15 @@ symbol = " "
 style = "bg:{{ colors.primary.default.hex }}"
 format = '[[$symbol($version) ](fg:{{ colors.on_secondary.default.hex }} bg:{{ colors.on_tertiary_container.default.hex }})]($style)'
 
+[java]
+symbol = " "
+style = "bg:{{ colors.primary.default.hex }}"
+format = '[[$symbol($version) ](fg:{{ colors.on_secondary.default.hex }} bg:{{ colors.on_tertiary_container.default.hex }})]($style)'
+
+[php]
+symbol = " "
+style = "bg:{{ colors.primary.default.hex }}"
+format = '[[$symbol($version) ](fg:{{ colors.on_secondary.default.hex }} bg:{{ colors.on_tertiary_container.default.hex }})]($style)'
+
+
+
